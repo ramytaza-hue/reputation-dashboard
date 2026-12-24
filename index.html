@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reputation Analytics — $299/mo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Primary navigation">
+      <div class="brand-badge">RT</div>
+      <nav class="nav-cards" id="navCards">
+        <button class="nav-card active" data-view="overview">
+          <span class="nav-label">Overview</span>
+          <span class="nav-meta">Live</span>
+        </button>
+        <button class="nav-card" data-view="reviews">
+          <span class="nav-label">Reviews</span>
+          <span class="nav-meta" id="navReviewCount">1,428</span>
+        </button>
+        <button class="nav-card" data-view="calc">
+          <span class="nav-label">Calc Math</span>
+          <span class="nav-meta">Sim</span>
+        </button>
+        <button class="nav-card" data-view="disclosure">
+          <span class="nav-label">Legal</span>
+          <span class="nav-meta">Guardrail</span>
+        </button>
+      </nav>
+    </aside>
+
+    <main class="main-panel">
+      <section class="disclosure-banner" role="note">
+        <strong>LEGAL DISCLOSURE:</strong> Operational & informational analytics only. Does not guarantee search rankings, review volume, star ratings, or revenue. Users are solely responsible for platform compliance (no review gating or incentives) and messaging consent. AI drafts require human approval before posting.
+      </section>
+
+      <header class="workspace-header">
+        <div>
+          <h1>Dental Care Partners</h1>
+          <p class="subtitle">Mobile-first reputation & rating math workspace</p>
+        </div>
+        <span class="plan-pill">PRO PLAN · $299/mo</span>
+      </header>
+
+      <div id="viewContainer"></div>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
