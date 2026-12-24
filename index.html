@@ -3,49 +3,81 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Reputation Analytics — $299/mo</title>
+  <title>Reputation Analytics — Glassy Modern Workspace</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
   <div class="app-shell">
-    <aside class="sidebar" aria-label="Primary navigation">
-      <div class="brand-badge">RT</div>
+    <aside class="sidebar glass-panel" aria-label="Primary navigation">
+      <div class="brand-badge" title="Reputation Analytics">RA</div>
+
       <nav class="nav-cards" id="navCards">
-        <button class="nav-card active" data-view="overview">
-          <span class="nav-label">Overview</span>
-          <span class="nav-meta">Live</span>
+        <button class="nav-card active" data-view="overview" type="button">
+          <span class="nav-icon">◈</span>
+          <span class="nav-text">
+            <span class="nav-label">Overview</span>
+            <span class="nav-meta">Live</span>
+          </span>
         </button>
-        <button class="nav-card" data-view="reviews">
-          <span class="nav-label">Reviews</span>
-          <span class="nav-meta" id="navReviewCount">1,428</span>
+
+        <button class="nav-card" data-view="reviews" type="button">
+          <span class="nav-icon">★</span>
+          <span class="nav-text">
+            <span class="nav-label">Reviews</span>
+            <span class="nav-meta" id="navReviewCount">1,428</span>
+          </span>
         </button>
-        <button class="nav-card" data-view="calc">
-          <span class="nav-label">Calc Math</span>
-          <span class="nav-meta">Sim</span>
+
+        <button class="nav-card" data-view="calc" type="button">
+          <span class="nav-icon">⊞</span>
+          <span class="nav-text">
+            <span class="nav-label">Calc Math</span>
+            <span class="nav-meta">Sim</span>
+          </span>
         </button>
-        <button class="nav-card" data-view="disclosure">
-          <span class="nav-label">Legal</span>
-          <span class="nav-meta">Guardrail</span>
+
+        <button class="nav-card" data-view="disclosure" type="button">
+          <span class="nav-icon">◎</span>
+          <span class="nav-text">
+            <span class="nav-label">Legal</span>
+            <span class="nav-meta">Privacy</span>
+          </span>
         </button>
       </nav>
+
+      <div class="sidebar-footer">
+        <div class="status-dot"></div>
+        <span class="status-label">Local Only</span>
+      </div>
     </aside>
 
     <main class="main-panel">
-      <section class="disclosure-banner" role="note">
-        <strong>LEGAL DISCLOSURE:</strong> Operational & informational analytics only. Does not guarantee search rankings, review volume, star ratings, or revenue. Users are solely responsible for platform compliance (no review gating or incentives) and messaging consent. AI drafts require human approval before posting.
+      <section class="disclosure-banner glass-pill-banner" role="note">
+        <span class="banner-dot"></span>
+        <p><strong>LEGAL DISCLOSURE:</strong> Operational &amp; informational analytics only. Does not guarantee search rankings, review volume, star ratings, or revenue. Users are solely responsible for platform compliance (no review gating or incentives) and messaging consent.</p>
       </section>
 
       <header class="workspace-header">
         <div>
+          <p class="eyebrow">Reputation Analytics Workspace</p>
           <h1>Dental Care Partners</h1>
-          <p class="subtitle">Mobile-first reputation & rating math workspace</p>
         </div>
-        <span class="plan-pill">PRO PLAN · $299/mo</span>
+        <div class="header-actions">
+          <span class="badge-soft" id="headerSourcePill">Sample dataset</span>
+          <span class="plan-pill">PRO PLAN · $299/mo</span>
+        </div>
       </header>
 
       <div id="viewContainer"></div>
     </main>
   </div>
+
   <script src="app.js"></script>
 </body>
 </html>
